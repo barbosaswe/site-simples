@@ -4,22 +4,22 @@
 
 Este projeto foi desenvolvido durante o curso **"Crie um site simples usando HTML, CSS e JavaScript"**, oferecido pela **Fundação Bradesco - Escola Virtual**.
 
-O objetivo foi aplicar na prática os fundamentos do desenvolvimento web, criando uma página simples com estrutura, estilo e interatividade.
+A proposta foi criar uma página web simples aplicando conceitos fundamentais do desenvolvimento front-end, utilizando HTML para estruturação, CSS para estilização e JavaScript para adicionar interatividade.
 
 ---
 
 ## 🚀 Tecnologias utilizadas
 
 💻 **HTML5**  
-Responsável pela estrutura e organização dos elementos da página.
+Utilizado para criar a estrutura e organização dos elementos da página.
 
 🎨 **CSS3**  
-Utilizado para estilização, criação de temas claro e escuro e personalização visual da página.
+Responsável pela estilização da interface, criação dos temas claro e escuro e personalização visual.
 
 ⚡ **JavaScript**  
-Responsável pela interatividade, incluindo a troca dinâmica entre os temas da página.
+Utilizado para adicionar interatividade, manipular elementos da página e implementar a troca de temas.
 
-🛠️ **Ferramenta utilizada:**
+🛠️ **Ferramenta utilizada**
 - Visual Studio Code
 
 ---
@@ -28,19 +28,21 @@ Responsável pela interatividade, incluindo a troca dinâmica entre os temas da 
 
 Durante o projeto foram aplicados conhecimentos como:
 
-✅ Estruturação de páginas HTML  
-✅ Criação e aplicação de estilos CSS  
+✅ Estruturação de páginas com HTML  
+✅ Criação de estilos utilizando CSS  
 ✅ Uso de classes, IDs e seletores CSS  
-✅ Criação de temas claro e escuro  
+✅ Implementação de temas claro e escuro  
 ✅ Manipulação de elementos HTML com JavaScript  
-✅ Utilização de eventos de clique  
-✅ Organização do código utilizando boas práticas
+✅ Criação de eventos de clique  
+✅ Organização e boas práticas de código
 
 ---
 
-## 🎯 Objetivo do aprendizado
+## 💡 O que aprendi
 
-O projeto teve como objetivo fortalecer a base em desenvolvimento front-end, compreendendo como HTML, CSS e JavaScript trabalham juntos para criar páginas web funcionais e interativas.
+Este projeto ajudou a fortalecer minha base em desenvolvimento front-end, entendendo como HTML, CSS e JavaScript trabalham juntos para criar páginas web funcionais e interativas.
+
+Também pratiquei conceitos importantes como separação de responsabilidades, organização de código e utilização de ferramentas de desenvolvimento para testes e melhorias.
 
 ---
 
@@ -55,9 +57,6 @@ O projeto teve como objetivo fortalecer a base em desenvolvimento front-end, com
 
 **Alex Barbosa**
 
-🔗 LinkedIn: [Adicione seu link aqui]  
-🔗 GitHub: [Adicione seu link aqui]
-
 ---
 
-⭐ Projeto desenvolvido para fins de estudo e evolução na área de tecnologia.
+⭐ Projeto desenvolvido para fins de estudo e aprimoramento dos conhecimentos em desenvolvimento web.
